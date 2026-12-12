@@ -547,8 +547,8 @@ class ControllerCatalogProduct extends Controller {
 		$this->document->addScript('view/javascript/summernote/summernote.min.js');
 		$this->document->addScript('view/javascript/summernote/summernote-image-attributes.js');
 
-		if (file_exists('view/javascript/summernote/lang/' . $this->language->get('summernote') . '.min.js')) {
-			$this->document->addScript('view/javascript/summernote/lang/summernote/summernote-' . $this->language->get('summernote') . '.min.js');
+		if (file_exists('view/javascript/summernote/lang/summernote-' . $this->language->get('summernote') . '.min.js')) {
+			$this->document->addScript('view/javascript/summernote/lang/summernote-' . $this->language->get('summernote') . '.min.js');
 		}
 
 		if (file_exists('view/javascript/summernote/img-lang/' . $this->language->get('summernote') . '.js')) {
